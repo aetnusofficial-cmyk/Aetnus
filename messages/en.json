@@ -1,0 +1,50 @@
+{
+  "Header": {
+    "products": "Products",
+    "technology": "Technology",
+    "support": "Support",
+    "about": "About",
+    "shop_now": "Shop Now"
+  },
+  "Cart": {
+    "title": "Cart",
+    "empty": "Your cart is empty",
+    "total": "Total",
+    "checkout": "Checkout with Stripe",
+    "secure": "Secure checkout powered by Stripe"
+  },
+  "Footer": {
+    "tagline": "Precision-Engineered Technology for Makers and Professionals.",
+    "col_products": "Products",
+    "col_support": "Support",
+    "col_company": "Company",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "Home": {
+    "hero_label": "Graphene-Powered Innovation",
+    "hero_title": "Engineered for <accent>Precision</accent>",
+    "hero_desc": "Far-infrared graphene build surfaces for flawless 3D prints. Technology you can trust.",
+    "hero_cta_primary": "Explore Products",
+    "hero_cta_secondary": "Our Technology",
+    "stat_1_val": "63s",
+    "stat_1_label": "Heat to 60°C",
+    "stat_2_val": "20K+",
+    "stat_2_label": "Hour Lifespan",
+    "stat_3_val": "10m",
+    "stat_3_label": "Installation",
+    "stat_4_val": "±2%",
+    "stat_4_label": "Power Tolerance"
+  },
+  "Product": {
+    "add_to_cart": "Add to Cart",
+    "buy_now": "Buy Now",
+    "specs_title": "Technical Specifications",
+    "specs_subtitle": "Built to <accent>Perform</accent>",
+    "features_title": "Key Features",
+    "features_subtitle": "What Makes It <accent>Different</accent>",
+    "about_title": "About This Product",
+    "view_details": "View Details →"
+  }
+}

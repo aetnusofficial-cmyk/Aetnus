@@ -1,0 +1,50 @@
+{
+  "Header": {
+    "products": "Produkte",
+    "technology": "Technologie",
+    "support": "Support",
+    "about": "Über uns",
+    "shop_now": "Jetzt einkaufen"
+  },
+  "Cart": {
+    "title": "Warenkorb",
+    "empty": "Ihr Warenkorb ist leer",
+    "total": "Gesamt",
+    "checkout": "Zur Kasse mit Stripe",
+    "secure": "Sichere Kasse bereitgestellt von Stripe"
+  },
+  "Footer": {
+    "tagline": "Präzisionsgefertigte Technologie für Maker und Profis.",
+    "col_products": "Produkte",
+    "col_support": "Support",
+    "col_company": "Unternehmen",
+    "rights": "Alle Rechte vorbehalten.",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen"
+  },
+  "Home": {
+    "hero_label": "Graphen-gestützte Innovation",
+    "hero_title": "Entwickelt für <accent>Präzision</accent>",
+    "hero_desc": "Ferninfrarot-Graphen-Druckplatten für makellose 3D-Drucke. Technologie, der Sie vertrauen können.",
+    "hero_cta_primary": "Produkte entdecken",
+    "hero_cta_secondary": "Unsere Technologie",
+    "stat_1_val": "63s",
+    "stat_1_label": "Erhitzen auf 60°C",
+    "stat_2_val": "20K+",
+    "stat_2_label": "Stunden Lebensdauer",
+    "stat_3_val": "10m",
+    "stat_3_label": "Installation",
+    "stat_4_val": "±2%",
+    "stat_4_label": "Leistungstoleranz"
+  },
+  "Product": {
+    "add_to_cart": "In den Warenkorb",
+    "buy_now": "Jetzt kaufen",
+    "specs_title": "Technische Spezifikationen",
+    "specs_subtitle": "Gebaut für <accent>Leistung</accent>",
+    "features_title": "Hauptmerkmale",
+    "features_subtitle": "Was es <accent>besonders</accent> macht",
+    "about_title": "Über dieses Produkt",
+    "view_details": "Details ansehen →"
+  }
+}

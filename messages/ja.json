@@ -1,0 +1,50 @@
+{
+  "Header": {
+    "products": "製品",
+    "technology": "テクノロジー",
+    "support": "サポート",
+    "about": "Aetnusについて",
+    "shop_now": "今すぐ購入"
+  },
+  "Cart": {
+    "title": "カート",
+    "empty": "カートは空です",
+    "total": "合計",
+    "checkout": "Stripeで決済する",
+    "secure": "Stripeによる安全な決済"
+  },
+  "Footer": {
+    "tagline": "メーカーと専門家のための精密工学テクノロジー。",
+    "col_products": "製品",
+    "col_support": "サポート",
+    "col_company": "会社",
+    "rights": "無断転載を禁じます。",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約"
+  },
+  "Home": {
+    "hero_label": "グラフェンがもたらす革新",
+    "hero_title": "<accent>精密さ</accent>を追求した設計",
+    "hero_desc": "完璧な3Dプリントを実現する遠赤外線グラフェン造形プレート。信頼できるテクノロジー。",
+    "hero_cta_primary": "製品を見る",
+    "hero_cta_secondary": "当社のテクノロジー",
+    "stat_1_val": "63秒",
+    "stat_1_label": "60°Cまでの加熱時間",
+    "stat_2_val": "20K+",
+    "stat_2_label": "時間の寿命",
+    "stat_3_val": "10分",
+    "stat_3_label": "設置時間",
+    "stat_4_val": "±2%",
+    "stat_4_label": "電力許容差"
+  },
+  "Product": {
+    "add_to_cart": "カートに追加",
+    "buy_now": "今すぐ購入",
+    "specs_title": "技術仕様",
+    "specs_subtitle": "<accent>最高のパフォーマンス</accent>のために",
+    "features_title": "主な特徴",
+    "features_subtitle": "他にはない<accent>違い</accent>",
+    "about_title": "この製品について",
+    "view_details": "詳細を見る →"
+  }
+}

@@ -1,0 +1,18 @@
+.ctas {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.addToCart {
+  flex: 1;
+}
+
+.buyNow {
+  flex: 1;
+}
+
+@media (max-width: 768px) {
+  .ctas {
+    flex-direction: column;
+  }
+}

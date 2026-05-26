@@ -1,0 +1,50 @@
+{
+  "Header": {
+    "products": "Productos",
+    "technology": "Tecnología",
+    "support": "Soporte",
+    "about": "Acerca de",
+    "shop_now": "Comprar Ahora"
+  },
+  "Cart": {
+    "title": "Carrito",
+    "empty": "Tu carrito está vacío",
+    "total": "Total",
+    "checkout": "Pagar con Stripe",
+    "secure": "Pago seguro con Stripe"
+  },
+  "Footer": {
+    "tagline": "Tecnología de precisión para creadores y profesionales.",
+    "col_products": "Productos",
+    "col_support": "Soporte",
+    "col_company": "Compañía",
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "Home": {
+    "hero_label": "Innovación impulsada por grafeno",
+    "hero_title": "Diseñado para la <accent>Precisión</accent>",
+    "hero_desc": "Superficies de construcción de grafeno con infrarrojo lejano para impresiones 3D impecables. Tecnología en la que puedes confiar.",
+    "hero_cta_primary": "Explorar Productos",
+    "hero_cta_secondary": "Nuestra Tecnología",
+    "stat_1_val": "63s",
+    "stat_1_label": "Calentar a 60°C",
+    "stat_2_val": "20K+",
+    "stat_2_label": "Horas de Vida",
+    "stat_3_val": "10m",
+    "stat_3_label": "Instalación",
+    "stat_4_val": "±2%",
+    "stat_4_label": "Tolerancia de Potencia"
+  },
+  "Product": {
+    "add_to_cart": "Añadir al Carrito",
+    "buy_now": "Comprar Ahora",
+    "specs_title": "Especificaciones Técnicas",
+    "specs_subtitle": "Construido para <accent>Rendir</accent>",
+    "features_title": "Características Principales",
+    "features_subtitle": "Lo que lo hace <accent>Diferente</accent>",
+    "about_title": "Acerca de este producto",
+    "view_details": "Ver Detalles →"
+  }
+}
